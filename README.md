@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="banner" />
+<img src="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner.gif" width="100%" alt="banner" />
 
-### levis
+<br/><br/>
 
-`Rust` · `Go` · `TypeScript` · `Python`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner-light.svg" />
+  <img alt="levis (@Arean-Max)" src="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner-dark.svg" width="100%" />
+</picture>
 
 <br/>
 
