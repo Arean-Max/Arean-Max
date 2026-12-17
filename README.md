@@ -25,7 +25,6 @@
 - [**synchro-nova**](https://github.com/Arean-Max/synchro-nova) — digital vibrance, LUTs, low-latency windows tweaks (`Rust`, `Tauri v2`)
 - [**Matrix**](https://github.com/Arean-Max/Matrix) — self-hosted licensing with TPM attestation (`Go`, `Rust`)
 - [**Dictator-Desktop**](https://github.com/Arean-Max/Dictator-Desktop) — rust port of Dictator (`Rust`)
-- [**OpenCrypt**](https://github.com/Arean-Max/OpenCrypt) — windows context-menu file encryption (`Rust`, `Python`)
 - [**Mechvibes-Mercy**](https://github.com/Arean-Max/Mechvibes-Mercy) — customized MechvibesDX fork (`Rust`, `Dioxus`)
 
 `mostral@duck.com`
