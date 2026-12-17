@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner.gif" width="100%" alt="banner" />
+<img src="https://raw.githubusercontent.com/Arean-Max/Arean-Max/main/assets/banner.gif" width="840" alt="banner" />
 
 <br/><br/>
 
